@@ -86,9 +86,7 @@ export default function App() {
               vintage-inspired collection. Elegance, warmth, and nostalgia in
               every product.
             </p>
-            <button className="bg-rose-600 hover:bg-rose-700 text-white px-8 py-3 rounded-lg shadow transition">
-              Shop Now
-            </button>
+           
           </div>
           <img
             src="https://t4.ftcdn.net/jpg/02/73/55/33/360_F_273553300_sBBxIPpLSn5iC5vC8FwzFh6BJDKvUeaC.jpg"
